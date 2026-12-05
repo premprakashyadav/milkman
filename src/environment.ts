@@ -4,5 +4,5 @@ export const environment = {
   supabaseUrl: 'https://dobktzidjfsxmkmtgtin.supabase.co',
   supabaseKey: 'sb_publishable_HEse8hOwELyQgBlOmP0vRw_wBVWQg-s',
   // Your hosted address, used in the WhatsApp bill link (no trailing slash)
-  appUrl: 'https://YOUR-APP.pages.dev',
+  appUrl: 'https://milkman.prem-sy89.workers.dev',
 };
