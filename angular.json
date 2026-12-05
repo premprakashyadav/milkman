@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "cli": { "analytics": false },
+  "projects": {
+    "app": {
+      "projectType": "application", "root": "", "sourceRoot": "src", "prefix": "app",
+      "architect": {
+        "build": {
+          "builder": "@angular/build:application",
+          "options": {
+            "browser": "src/main.ts", "index": "src/index.html", "tsConfig": "tsconfig.json",
+            "outputPath": "www", "polyfills": ["zone.js"], "styles": ["src/styles.css"],
+            "assets": [{ "glob": "**/*", "input": "public" }],
+            "allowedCommonJsDependencies": ["qrcode"]
+          },
+          "configurations": {
+            "production": { "outputHashing": "all", "budgets": [{ "type": "initial", "maximumError": "3mb" }] },
+            "development": { "optimization": false, "sourceMap": true }
+          },
+          "defaultConfiguration": "production"
+        },
+        "serve": {
+          "builder": "@angular/build:dev-server",
+          "configurations": { "development": { "buildTarget": "app:build:development" } },
+          "defaultConfiguration": "development"
+        }
+      }
+    }
+  }
+}

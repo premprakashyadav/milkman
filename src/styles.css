@@ -1,0 +1,33 @@
+@import "@ionic/angular/css/core.css";
+@import "@ionic/angular/css/normalize.css";
+@import "@ionic/angular/css/structure.css";
+@import "@ionic/angular/css/typography.css";
+@import "@ionic/angular/css/padding.css";
+@import "@ionic/angular/css/flex-utils.css";
+@import "@ionic/angular/css/text-alignment.css";
+
+:root {
+  --ion-color-primary: #0f6b5c; --ion-color-primary-rgb: 15,107,92; --ion-color-primary-contrast: #fff;
+  --ion-color-primary-contrast-rgb: 255,255,255; --ion-color-primary-shade: #0d5e51; --ion-color-primary-tint: #277a6c;
+  --ion-background-color: #f5f7f2; --ion-background-color-rgb: 245,247,242;
+  --ion-item-background: #fff; --ion-toolbar-background: #fff;
+}
+ion-card { background: #fff; border-radius: 16px; margin: 12px 0; box-shadow: 0 2px 10px rgba(20,50,40,.08); }
+.wrap { max-width: 720px; margin: 0 auto; padding: 12px 14px 96px; }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.stat { background: #fff; border-radius: 16px; padding: 14px; box-shadow: 0 2px 10px rgba(20,50,40,.08); }
+.stat small, .muted { color: #5f6f69; }
+.stat b { display: block; font-size: 1.45rem; margin-top: 4px; }
+.hero { background: linear-gradient(135deg,#0f6b5c,#1b8f6f); color: #fff; border-radius: 20px; padding: 18px; margin-bottom: 12px; }
+.hero b { font-size: 2rem; display: block; }
+.row { display: flex; align-items: center; gap: 8px; }
+.row .grow { flex: 1; min-width: 0; }
+.chip { display: inline-block; background: #e8f3ef; color: #0d5e51; border-radius: 99px; padding: 2px 10px; margin: 4px 4px 0 0; font-size: .8rem; }
+.chip.warn { background: #fdf0d9; color: #8a5300; }
+.stepper { display: flex; align-items: center; gap: 6px; }
+.stepper b { min-width: 64px; text-align: center; }
+.empty { text-align: center; color: #5f6f69; padding: 36px 12px; }
+table.t { width: 100%; border-collapse: collapse; font-size: .9rem; }
+table.t td, table.t th { padding: 7px 4px; border-bottom: 1px solid #e5ebe7; text-align: right; }
+table.t td:first-child, table.t th:first-child { text-align: left; }
+ion-list { border-radius: 14px; margin: 10px 0; }
